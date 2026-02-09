@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ruby life_weeks.rb:*)"
+    ]
+  }
+}
